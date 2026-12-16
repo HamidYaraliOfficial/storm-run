@@ -1,8 +1,5 @@
 ﻿![Mairi climbing a breaking swell beneath a fork of lightning](checks/round-4/hero.jpg)
 
-<p align="center">
-  <a href="https://buymeacoffee.com/prasenx"><img src="https://raw.githubusercontent.com/HamidYaraliOfficial/HamidYaraliOfficial/main/assets/support/bmc-button.png" alt="Buy me a coffee" height="44"></a>&nbsp;&nbsp;<a href="https://github.com/sponsors/HamidYaraliOfficial"><img src="https://raw.githubusercontent.com/HamidYaraliOfficial/HamidYaraliOfficial/main/assets/support/github-sponsor.svg" alt="Sponsor on GitHub" height="44"></a>
-</p>
 
 # Storm Run
 
